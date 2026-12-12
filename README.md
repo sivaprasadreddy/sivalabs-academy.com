@@ -41,10 +41,3 @@ Configure separate preview variables if you want submissions from preview deploy
 
 - [Deploy Hugo on Cloudflare Pages](https://developers.cloudflare.com/pages/framework-guides/deploy-a-hugo-site/)
 - [Cloudflare Email Sending](https://developers.cloudflare.com/email-service/)
-
-## Edit content
-
-- **Catalogue** — Each Markdown file under `content/courses/` defines a course. Edit these files to update formats, instructor information, prices, durations, prerequisites, and syllabi. The catalogue, homepage cards, and enquiry selector read from these files.
-- **Learning materials** — Edit `content/resources/index.md` to describe available materials. Store paid recordings, PDFs, and ZIP files behind access controls outside the Hugo project. Share access with learners after arranging payment.
-- **Enquiries** — Review submissions in your inbox, reply to the learner, and coordinate payment and access by email.
-- Review the instructor copy in `content/about/index.md` before publishing.
