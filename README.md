@@ -44,7 +44,7 @@ Configure separate preview variables if you want submissions from preview deploy
 
 ## Edit content
 
-- **Catalogue** — Each Markdown file under `content/courses/` defines a course. Replace the sample listings with confirmed formats, instructor information, prices, durations, prerequisites, and syllabi. The catalogue, homepage cards, and enquiry selector read from these files.
+- **Catalogue** — Each Markdown file under `content/courses/` defines a course. Edit these files to update formats, instructor information, prices, durations, prerequisites, and syllabi. The catalogue, homepage cards, and enquiry selector read from these files.
 - **Learning materials** — Edit `content/resources/index.md` to describe available materials. Store paid recordings, PDFs, and ZIP files behind access controls outside the Hugo project. Share access with learners after arranging payment.
 - **Enquiries** — Review submissions in your inbox, reply to the learner, and coordinate payment and access by email.
 - Review the instructor copy in `content/about/index.md` before publishing.

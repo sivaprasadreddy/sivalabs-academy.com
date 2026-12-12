@@ -17,7 +17,7 @@
   </div>
 </section>
 <section class="wrap section">
-  <div class="section-heading"><div><h2>Explore the catalogue</h2><p>Preview proposed topics, formats, and syllabi.</p></div><a href="{{ "courses/" | relURL }}">All courses <span aria-hidden="true">→</span></a></div>
+  <div class="section-heading"><div><h2>Explore the catalogue</h2><p>Browse live online workshops and explore what each one covers.</p></div><a href="{{ "courses/" | relURL }}">All courses <span aria-hidden="true">→</span></a></div>
   {{ with site.GetPage "/courses" }}<div class="cards">{{ range first 3 .RegularPages.ByWeight }}{{ partial "course-card.html" . }}{{ end }}</div>{{ end }}
 </section>
 <section class="wrap section"><div class="callout"><div><h2>Interested in a course?</h2><p>Tell us what you’d like to learn. We’ll reply by email with availability and next steps.</p></div><a class="button primary" href="{{ "contact/" | relURL }}">Join a course <span aria-hidden="true">↗</span></a></div></section>

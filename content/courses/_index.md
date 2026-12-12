@@ -1,4 +1,4 @@
 +++
 title = 'Courses'
 +++
-These sample listings show the topics and formats SivaLabs Academy could offer. Enquire for availability, schedules, and pricing.
+Browse live online workshops on Spring Boot, Spring Modulith, and Spring AI. Explore each syllabus and enquire for availability, schedules, and pricing.
