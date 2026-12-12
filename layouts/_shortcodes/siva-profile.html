@@ -1,0 +1,4 @@
+<div class="about-profile">
+  {{ partial "siva-portrait.html" . }}
+  <div>{{ .Page.RenderString (dict "display" "block") (strings.TrimSpace .Inner) }}</div>
+</div>

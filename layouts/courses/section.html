@@ -1,0 +1,7 @@
+{{ define "main" }}
+<section class="wrap section">
+  <h1>{{ .Title }}</h1>
+  <div class="intro">{{ .Content }}</div>
+  <div class="cards">{{ range .RegularPages.ByWeight }}{{ partial "course-card.html" . }}{{ end }}</div>
+</section>
+{{ end }}

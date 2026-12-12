@@ -1,0 +1,6 @@
+<article class="card">
+  <p class="eyebrow">{{ .Params.format }}</p>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p>{{ .Description }}</p>
+  <a class="card-link" href="{{ .RelPermalink }}" aria-label="View course details for {{ .Title }}">View course <span aria-hidden="true">→</span></a>
+</article>

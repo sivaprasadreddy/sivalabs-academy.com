@@ -1,0 +1,27 @@
+baseURL = 'https://sivalabs-academy.com/'
+locale = 'en'
+title = 'SivaLabs Academy'
+disableKinds = ['taxonomy', 'term']
+[params]
+description = 'Practical software development courses and resources from SivaLabs Academy.'
+
+
+[[params.socials]]
+label = 'Twitter/X'
+icon = 'x'
+url = 'https://x.com/sivalabs'
+
+[[params.socials]]
+label = 'LinkedIn'
+icon = 'linkedin'
+url = 'https://www.linkedin.com/in/ksivaprasadreddy/'
+
+[[params.socials]]
+label = 'YouTube'
+icon = 'youtube'
+url = 'https://www.youtube.com/sivalabs'
+
+[[params.socials]]
+label = 'GitHub'
+icon = 'github'
+url = 'https://github.com/sivaprasadreddy'

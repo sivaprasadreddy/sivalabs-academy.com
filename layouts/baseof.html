@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{ if .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="{{ "/" | relURL }}"><span aria-hidden="true">S</span> SivaLabs Academy</a>
+    <nav aria-label="Main navigation">
+      {{ $page := . }}
+      {{ range slice "/courses" "/resources" "/about" "/faq" "/contact" }}
+        {{ with site.GetPage . }}
+        <a href="{{ .RelPermalink }}"{{ if eq . $page }} aria-current="page"{{ else if .IsAncestor $page }} aria-current="location"{{ end }}>{{ .LinkTitle }}</a>
+        {{ end }}
+      {{ end }}
+    </nav>
+  </div></header>
+  <main id="main">{{ block "main" . }}{{ end }}</main>
+  <footer><div class="wrap footer-inner">
+    <p class="copyright">© {{ now.Year }} {{ site.Title }}</p>
+    <nav class="footer-links" aria-label="Footer links">
+      <a href="{{ "contact/" | relURL }}">Contact</a>
+      {{ range site.Params.socials }}
+        <a class="social-link" href="{{ .url }}" target="_blank" rel="me noopener noreferrer" aria-label="{{ .label }} (opens in a new tab)" title="{{ .label }}">{{ partial "social-icon.html" .icon }}</a>
+      {{ end }}
+    </nav>
+  </div></footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{{ define "main" }}
+<section class="wrap section">
+  <a class="back" href="{{ "courses/" | relURL }}">← All courses</a>
+  <h1>{{ .Title }}</h1><p class="intro">{{ .Description }}</p>
+  <div class="detail">
+    <article class="prose">{{ .Content }}</article>
+    <aside class="card course-facts">
+      <h2>Course details</h2>
+      <dl>
+        <dt>Instructor</dt><dd>{{ .Params.instructor }}</dd>
+        <dt>Format</dt><dd>{{ .Params.format }}</dd>
+        <dt>Duration</dt><dd>{{ .Params.duration }}</dd>
+        <dt>Price</dt><dd>{{ .Params.price }}</dd>
+      </dl>
+      <a class="button primary" href="{{ "contact/" | relURL }}?course={{ .File.ContentBaseName | urlquery }}">Enquire about this course</a>
+    </aside>
+  </div>
+</section>
+{{ end }}
